@@ -1,0 +1,68 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+:root {
+  color-scheme: light;
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #f2f6fb;
+  color: #0f172a;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(242, 246, 251, 0.45) 0%, rgba(255, 245, 247, 0.38) 45%, rgba(255, 255, 255, 0.32) 100%),
+    url('/assets/hematology-hero-4k.png');
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-color: #f2f6fb;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.glass-panel {
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(32px);
+  border: 1px solid rgba(226, 232, 240, 0.7);
+  box-shadow: 0 32px 80px -40px rgba(15, 23, 42, 0.35);
+}
+
+.primary-gradient {
+  background: linear-gradient(135deg, #bf1f3c 0%, #e6455d 45%, #ff6b84 100%);
+}
+
+.metric-tile {
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(226, 232, 240, 0.55);
+  padding: 1.75rem;
+  box-shadow: 0 26px 60px -36px rgba(190, 31, 60, 0.28);
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, #7f5af0 0%, #bf1f3c 55%, #ff6b84 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+    background-position: center;
+  }
+
+  .glass-panel {
+    border-radius: 20px;
+    padding: 1.5rem;
+  }
+
+  .metric-tile {
+    border-radius: 18px;
+    padding: 1.25rem;
+  }
+}
